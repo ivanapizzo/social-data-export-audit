@@ -36,10 +36,7 @@ console.log("\nNo te siguen de vuelta:\n");
 console.log(notFollowingBack.join("\n"));
 console.log(`\nTotal: ${notFollowingBack.length}\n`);
 
-const suspect = "maguifloresp";
-
 console.log("\n--- AUDIT ---");
-console.log("suspect:", suspect);
 console.log("in followingArr:", followingArr.includes(suspect));
 console.log("in followersArr:", followersArr.includes(suspect));
 console.log("in notFollowingBack:", notFollowingBack.includes(suspect));
