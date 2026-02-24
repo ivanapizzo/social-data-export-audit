@@ -1,0 +1,85 @@
+# Social Data Export Audit Tool
+
+CLI tool to analyze **user-owned social network export data**, with a focus on handling
+real-world inconsistencies, privacy constraints, and schema variations.
+
+This project was built as a practical exercise in:
+
+- working with imperfect datasets
+- auditing exported user data
+- normalizing heterogeneous schemas
+- making informed, ethical technical decisions
+
+---
+
+## What this tool does
+
+- Parses **locally exported social network data** (e.g. followers / following lists)
+- Handles inconsistent JSON structures across exports
+- Normalizes usernames safely
+- Detects:
+  - accounts you follow that do not follow you back
+  - (optionally) unfollows between two export snapshots
+- Can sort results by timestamp when available
+
+> ⚠️ This tool does **not** perform scraping, automation, or API calls.
+> It only processes data explicitly exported by the user.
+
+---
+
+## Why this exists
+
+Social platforms provide data exports due to legal requirements,
+but those exports often come with:
+
+- fragmented files
+- inconsistent schemas
+- missing or optional fields
+- limited documentation
+
+This project focuses on **understanding and adapting to those constraints**
+rather than assuming ideal data structures.
+
+---
+
+## Privacy & Ethics
+
+- No credentials are required
+- No network requests are made
+- All processing is done **locally**
+- Exported data files are intentionally excluded via `.gitignore`
+
+This repository contains **code only**, never personal or third-party data.
+
+---
+
+## Example use cases
+
+- Audit your own social network exports
+- Learn how to work with unknown or evolving data schemas
+- Practice defensive programming with real-world data
+- Compare user-owned datasets over time
+
+---
+
+## Tech stack
+
+- Node.js
+- File system (fs)
+- Plain JavaScript (no external dependencies)
+
+---
+
+## Notes
+
+This is intentionally a **CLI / script-based tool**.
+It is not meant to be a consumer-facing app.
+
+The goal is clarity, correctness, and respect for data ownership.
+
+---
+
+## Disclaimer
+
+This project is not affiliated with any social network.
+It operates solely on data voluntarily exported by the user.

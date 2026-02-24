@@ -1,0 +1,17 @@
+# Instagram exports (PRIVATE DATA)
+followers_1.json
+following.json
+
+# Generated outputs
+*.txt
+*.csv
+
+# Node / OS junk
+node_modules/
+.DS_Store
+
+# Carpeta datos de terceros
+Dan
+dan.js
+followers_1.json
+following.json
